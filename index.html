@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>USTP-CLAVERIA</title>
+  <title>USTP=CLAVERIA</title>
 
-  <!-- 🧠 Messenger / Facebook preview control -->
+  <!-- 🧠 Messenger / Facebook preview (shows a decoy image instead of the gorilla) -->
   <meta property="og:title" content="Cool Website 😎">
   <meta property="og:description" content="Check this out! You’ll like it 👀">
-  <meta property="og:image" content="https://i.imgur.com/jS8x8xL.png"> <!-- harmless image -->
+  <meta property="og:image" content="https://i.imgur.com/jS8x8xL.png"> <!-- harmless preview -->
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -22,49 +22,43 @@
       align-items: center;
       justify-content: center;
       flex-direction: column;
-      height: 100vh;
+      min-height: 100vh;
       text-align: center;
     }
     h1 {
       color: #ffd166;
       margin-bottom: 20px;
     }
-    button {
-      background: #ffd166;
-      color: #000;
-      border: none;
-      border-radius: 8px;
-      padding: 12px 20px;
-      font-size: 16px;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-    button:hover {
-      background: #ffe48a;
-    }
     img {
-      display: none;
-      margin-top: 25px;
       width: 100%;
       max-width: 400px;
       border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    p {
+      margin-top: 15px;
+      color: #ccc;
+    }
+    a {
+      color: #ffd166;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
 <body>
-  <h1>Click to see something cool 😏</h1>
-  <button onclick="document.getElementById('surprise').style.display='block'">
-    Show Surprise
-  </button>
+  <h1>Good Morning 🦍</h1>
+  
+  <!-- 🦍 Gorilla image -->
+  <img src="good-morning.png" alt="Gorilla Image">
 
-  <!-- 🦍 Hidden Gorilla Image -->
-  <img id="surprise" src="good-morning.png" alt="Surprise Gorilla">
-
-  <script>
-    // Optional: scroll to reveal smoothly
-    document.querySelector('button').addEventListener('click', () => {
-      document.getElementById('surprise').scrollIntoView({behavior: 'smooth'});
-    });
-  </script>
+  <p>
+    Image source:
+    <a href="https://tenor.com/search/gorilla-giving-finger-gifs" target="_blank">
+      Tenor Gorilla GIFs
+    </a>
+  </p>
 </body>
 </html>
