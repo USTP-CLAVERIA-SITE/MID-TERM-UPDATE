@@ -3,65 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gorilla Image Showcase</title>
-  <meta property="og:image" content="">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Click to see something cool!">
-<meta property="og:description" content="You’ll be surprised 😎">
-<meta name="twitter:card" content="none">
+  <title>USTP-CLAVERIA</title>
+
+  <!-- 🧠 Messenger / Facebook preview control -->
+  <meta property="og:title" content="Cool Website 😎">
+  <meta property="og:description" content="Check this out! You’ll like it 👀">
+  <meta property="og:image" content="https://i.imgur.com/jS8x8xL.png"> <!-- harmless image -->
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: Arial, Helvetica, sans-serif;
       background: #0f1724;
       color: #fff;
-      min-height: 100vh;
+      font-family: Arial, sans-serif;
       display: flex;
       align-items: center;
       justify-content: center;
-    }
-    .card {
-      background: #18273f;
-      border-radius: 12px;
-      padding: 20px;
-      max-width: 600px;
-      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      flex-direction: column;
+      height: 100vh;
       text-align: center;
     }
     h1 {
-      margin-bottom: 15px;
-      font-size: 22px;
       color: #ffd166;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #ffd166;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      background: #ffe48a;
     }
     img {
+      display: none;
+      margin-top: 25px;
       width: 100%;
-      height: auto;
+      max-width: 400px;
       border-radius: 10px;
-      margin-bottom: 10px;
-    }
-    a {
-      color: #ffd166;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    a:hover {
-      text-decoration: underline;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Gorilla Image Showcase</h1>
-    
-    <!-- 👇 Change the filename below if your image name is different -->
-    <img src="good-morning.png" alt="Gorilla Image">
+  <h1>Click to see something cool 😏</h1>
+  <button onclick="document.getElementById('surprise').style.display='block'">
+    Show Surprise
+  </button>
 
-    <p>This is your local image displayed on your website.</p>
-    <p>Image source: 
-      <a href="https://tenor.com/search/gorilla-giving-finger-gifs" target="_blank">
-        Tenor Gorilla GIFs
-      </a>
-    </p>
-  </div>
+  <!-- 🦍 Hidden Gorilla Image -->
+  <img id="surprise" src="good-morning.png" alt="Surprise Gorilla">
+
+  <script>
+    // Optional: scroll to reveal smoothly
+    document.querySelector('button').addEventListener('click', () => {
+      document.getElementById('surprise').scrollIntoView({behavior: 'smooth'});
+    });
+  </script>
 </body>
 </html>
